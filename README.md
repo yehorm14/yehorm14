@@ -1,6 +1,6 @@
 ## Yehor Mykhailov
 
-Third-year Software Engineering student at the University of Glasgow. I build backend and full-stack web applications in Python and TypeScript, and I am looking for software engineering internships.
+Third-year Computing Science student at the University of Glasgow. I build backend and full-stack web applications in Python and TypeScript, and I am looking for software engineering internships.
 
 ### Selected projects
 

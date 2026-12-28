@@ -24,4 +24,4 @@ Python, TypeScript, JavaScript, SQL · FastAPI, Django, React, Vite, Tailwind ·
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/yehormykhailov/)
+[LinkedIn](https://www.linkedin.com/in/yehormykhailov/) · [CV (PDF)](Yehor-Mykhailov-CV.pdf)

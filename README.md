@@ -4,6 +4,8 @@ I’m a third-year Computing Science student at the University of Glasgow. I bui
 
 I’m a software engineering intern at PlythosAI. In June 2027, I’ll join J.P. Morgan as a Summer Analyst in the Software Engineer Program.
 
+**[My portfolio and CV website: yehor-mykhailov.pages.dev](https://yehor-mykhailov.pages.dev)**
+
 [CV (PDF)](Yehor-Mykhailov-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/yehormykhailov/)
 
 ### Selected projects
